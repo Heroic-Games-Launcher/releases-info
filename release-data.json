@@ -24,8 +24,8 @@
     "published_at": "2026-12-06T08:13:18Z"
   },
   "dxmt": {
-    "tag": "v0.80",
-    "published_at": "2026-04-23T10:52:06Z"
+    "tag": "v0.81",
+    "published_at": "2026-12-08T08:16:17Z"
   },
   "dxvk-mac": {
     "tag": "v1.10.3-20230507-repack",
@@ -40,8 +40,8 @@
     "published_at": "2026-04-17T22:26:17Z"
   },
   "vkd3d": {
-    "tag": "v3.1",
-    "published_at": "2026-11-18T00:28:50Z"
+    "tag": "v3.2",
+    "published_at": "2026-12-07T15:19:50Z"
   },
   "anticheatFiles": {
     "shaMac": "9848ab1e845afdbccb6eec3846e2ba10",
